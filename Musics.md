@@ -40,12 +40,16 @@
 `Rebecca Sugar - Everything Stays`
 [Music link used](https://www.youtube.com/watch?v=MNj8MwdFwHk)
 
+[`Sleeping Pandora - Through the Maze`](https://www.youtube.com/watch?v=O5bxie40kIM)
+
 [`Teen Titans Instrumental Intro Theme`](https://www.youtube.com/watch?v=yL75mtNZ6PA)
+
+[`The Kings Of Frog Island - Laid`](https://www.youtube.com/watch?v=4P-yqM2vJTQ)
+
+[`THE WHIRLINGS - worries on a shelf`](https://www.youtube.com/watch?v=IN405DZSnag)
 
 [`U.S. Christmas - Suzerain`](https://www.youtube.com/watch?v=jHSs_0YA3LU)
 
 [`Weedpecker - Nothingness`](https://www.youtube.com/watch?v=fDNfya48Nqs)
 
 [`Wooden Shjips - These Shadows`](https://www.youtube.com/watch?v=9obNLZpKlFE)
-
-[``]()
