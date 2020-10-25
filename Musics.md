@@ -8,8 +8,6 @@
 
 [`DOMO - Samsara`](https://www.youtube.com/watch?v=j0w_UEOjlTw&t=5s)
 
-[`U.S. Christmas - Suzerain`](https://www.youtube.com/watch?v=jHSs_0YA3LU)
-
 [`Mirovia - Multiversum`](https://www.youtube.com/watch?v=r-R1gZB0UnY)
 
 [`Mordecai and the Rigby's - Party Tonight Instrumental (Remastered)`](https://www.youtube.com/watch?v=T6kujB7k90o)
@@ -17,6 +15,8 @@
 [`My Sleeping Karma - Psilocybe`](https://www.youtube.com/watch?v=g0ThAw_TUG4)
 
 [`Teen Titans Instrumental Intro Theme`](https://www.youtube.com/watch?v=yL75mtNZ6PA)
+
+[`U.S. Christmas - Suzerain`](https://www.youtube.com/watch?v=jHSs_0YA3LU)
 
 [`Weedpecker - Nothingness`](https://www.youtube.com/watch?v=fDNfya48Nqs)
 
