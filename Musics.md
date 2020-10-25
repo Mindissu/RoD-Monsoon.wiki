@@ -1,4 +1,4 @@
-### **The music does not belong to us!**
+### **Musics does not belong to us!**
 
 # Musics list with artists and youtube music link:
 
