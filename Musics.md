@@ -2,6 +2,8 @@
 
 # Musics list with artists and youtube music link:
 
+[artiste - title]
+
 [`35007 - 2225`](https://www.youtube.com/watch?v=coqKYuv3NsY)
 
 [`35007 - 6174`](https://www.youtube.com/watch?v=NHoFPbgffnY)
